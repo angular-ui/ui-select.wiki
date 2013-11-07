@@ -3,6 +3,7 @@ Just to throw it all somewhere
 * Customizeable selected template
 * Customizeable list item template
 * Keyboard selection (up/down/enter)
+* Use left/right arrow keys to move the caret (ibeam) between items (multi-select)
 * Filtering list by typing
 * Capable of handling rich objects array
 * Async data (handled by AngularJS and `ng-repeat`)
