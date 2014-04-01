@@ -12,10 +12,15 @@ Just to throw it all somewhere
 * List Groups (future)
 * Validation (max/min/etc)
 * Tokenization using commas or string-separator (far-far-future)
+* Keyboard shortcuts 
+  * tabable
+  * backspace/del to clear the value while closed
+  * Key Down to open
 
 Options(?):
 * ~~Close on selection~~
 * Multi-select (tagging) & single-select
 * Custom sorting / matching / ~~filtering~~
+* opt-out on Android/iOS devices 
 
 This covers almost everything select2 is capable of doing, which is by far the most comprehensive solution currently available.
