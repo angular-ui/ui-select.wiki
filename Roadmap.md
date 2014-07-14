@@ -13,9 +13,9 @@ Just to throw it all somewhere
 * [ ] Validation (max/min/etc)
 * [ ] Tokenization using commas or string-separator (far-far-future)
 * [ ] Keyboard shortcuts 
-  * [ ] tabable
+  * [x] tabable
   * [ ] backspace/del to clear the value while closed
-  * [ ] Key Down to open
+  * [x] Key Down to open
 
 Options(?):
 * [x] Close on selection
