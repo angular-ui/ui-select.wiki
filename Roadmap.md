@@ -9,7 +9,7 @@ Just to throw it all somewhere
 * [x] Async data (handled by AngularJS and `ng-repeat`)
 * [ ] Pagination (far-future)
   * [ ] Scroll-based pagination (far-far-future)
-* [ ] List Groups (future)
+* [x] List Groups (future)
 * [ ] Validation (max/min/etc)
 * [ ] Tokenization using commas or string-separator (far-far-future)
 * [ ] Keyboard shortcuts 
