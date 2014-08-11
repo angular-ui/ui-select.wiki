@@ -12,9 +12,9 @@ Just to throw it all somewhere
 * [x] List Groups (future)
 * [ ] Validation (max/min/etc)
 * [ ] Tokenization using commas or string-separator (far-far-future)
-* [ ] Keyboard shortcuts 
+* [x] Keyboard shortcuts 
   * [x] tabable
-  * [ ] backspace/del to clear the value while closed
+  * [x] backspace/del to clear the value while closed
   * [x] Key Down to open
 
 Options(?):
