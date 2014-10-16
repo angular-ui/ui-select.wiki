@@ -7,7 +7,7 @@ Just to throw it all somewhere
 * [x] Filtering list by typing
 * [x] Capable of handling rich objects array
 * [x] Async data (handled by AngularJS and `ng-repeat`)
-* [ ] Pagination (far-future)
+* [ ] Pagination (far-future) [#316](https://github.com/angular-ui/ui-select/issues/316)
   * [ ] Scroll-based pagination (far-far-future)
 * [x] List Groups (future)
 * [ ] Validation (max/min/etc)
