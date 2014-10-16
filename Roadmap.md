@@ -16,6 +16,9 @@ Just to throw it all somewhere
   * [x] tabable
   * [x] backspace/del to clear the value while closed
   * [x] Key Down to open
+* [ ] Position
+  * [ ] Append list to body or any other element #43
+  * [ ] [Collision flip](http://api.jqueryui.com/position/) - Show the list above the target (if it dosen't fit) #234
 
 Options(?):
 * [x] Close on selection
