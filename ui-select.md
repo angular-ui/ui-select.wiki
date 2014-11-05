@@ -27,32 +27,8 @@ or as a property on the select element like:
     <ui-select ng-model="animal.id" theme="bootstrap">
         ...
     </ui-select>
-    
-### Multiple Selection
-
-Multi selection allows the user to select multiple values.  To enable it add the the `multiple` attribute to your select element; example:
-
-     <ui-select multiple ng-model="animal.id">
-        ...
-     </ui-select>
-     
-in the `ui-select-match` element you need to change your naming to match your selected item like:
-
-    <ui-select-match placeholder="Select person...">
-        {{$item.name}} &lt;{{$item.email}}&gt;
-    </ui-select-match>
-
-note the `$item` usage instead of `$select.selected.name` like in a our single item implementation.
-
-### Async
-
-     <ui-select-choices repeat="address in addresses track by $index"
-             refresh="refreshAddresses($select.search)"
-             refresh-delay="0">
 
 ### Attributes
-
-Options available on the select element:
 
 | option | description | value |
 |---|---|---|
@@ -68,3 +44,26 @@ Options available on the select element:
 |---|---|---|
 | `on-remove` | Occurs when an item was removed | `on-remove="someFunction($item, $model)"` |
 | `on-select` | Occurs when an item was selected | `on-select="someFunction($item, $model)"` |
+
+    
+### Examples: Multiple Selection
+
+Multi selection allows the user to select multiple values.  To enable it add the the `multiple` attribute to your select element; example:
+
+     <ui-select multiple ng-model="animal.id">
+        ...
+     </ui-select>
+     
+in the `ui-select-match` element you need to change your naming to match your selected item like:
+
+    <ui-select-match placeholder="Select person...">
+        {{$item.name}} &lt;{{$item.email}}&gt;
+    </ui-select-match>
+
+note the `$item` usage instead of `$select.selected.name` like in a our single item implementation.
+
+### Examples: Async
+
+     <ui-select-choices repeat="address in addresses track by $index"
+             refresh="refreshAddresses($select.search)"
+             refresh-delay="0">
