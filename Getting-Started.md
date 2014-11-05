@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Requirements
 
 - Angular >=1.2
