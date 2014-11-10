@@ -17,7 +17,7 @@ Just to throw it all somewhere
   * [x] backspace/del to clear the value while closed
   * [x] Key Down to open
 * [ ] Position
-  * [ ] Append list to body or any other element [#43](https://github.com/angular-ui/ui-select/issues/43)
+  * [ ] Append list to body or any other element [#41](https://github.com/angular-ui/ui-select/issues/41)
   * [ ] [Collision flip](http://api.jqueryui.com/position/) - Show the list above the target (if it dosen't fit) [#234](https://github.com/angular-ui/ui-select/issues/234)
 
 Options(?):
