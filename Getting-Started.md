@@ -47,4 +47,4 @@ in your application.  For RequireJS your setup might look like:
     
 Include the module in your application.
 
-    var module = angular.module('myapp', ['ui-select']);
+    var module = angular.module('myapp', ['ui.select']);
