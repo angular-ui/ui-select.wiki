@@ -34,7 +34,7 @@ or as a property on the select element like:
 |---|---|---|
 | `ng-disabled` | Control is disabled | boolean |
 | `search-enabled` | Search is enabled | boolean |
-| `reset-search-input` | | boolean |
+| `reset-search-input` | Clears the search box after selecting an option | boolean |
 | `theme` | Style of control, see themes section | string |
 | `ng-model` | Object bound to control | string,number,array |
 
