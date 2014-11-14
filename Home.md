@@ -1,1 +1,5 @@
-Welcome to the ui-select wiki!
+#### [0. Getting Started](https://github.com/angular-ui/ui-select/wiki/Getting-Started)
+#### [1. ui-select Directive](https://github.com/angular-ui/ui-select/wiki/ui-select)
+#### [2. ui-select-match Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-match)
+#### [3. ui-select-choices Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-choices)
+#### [4. FAQs](https://github.com/angular-ui/ui-select/wiki/FAQs)
