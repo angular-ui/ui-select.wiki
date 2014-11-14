@@ -28,6 +28,16 @@ or as a property on the select element like:
         ...
     </ui-select>
 
+### Global Config Options
+
+You can set some options at the global level using the `uiSelectConfig` constant like:
+
+    app.config(function(uiSelectConfig) {
+      uiSelectConfig.theme = 'bootstrap';
+      uiSelectConfig.resetSearchInput = true;
+    });
+
+
 ### Attributes
 
 | option | description | value |
