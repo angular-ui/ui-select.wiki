@@ -1,43 +1,5 @@
 The `ui-select` directive is the main directive of the module.
 
-### Themes
-
-ui-select has the following themes:
-
-- `bootstrap` inspired from the popular [bootstrap framework](http://getbootstrap.com/).
-- `select2` inspired from [select2](http://ivaynberg.github.io/select2/) jQuery widget
-- `selectize` inspired from [selectize](http://brianreavis.github.io/selectize.js/) jQuery widget
-
-You must include the theme asset from the project in order to utilize the theme.
-
-    <link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.css">
-    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/select2/3.4.5/select2.css">
-    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/selectize.js/0.8.5/css/selectize.default.css">
-
-Themes can be set at a global level using a provider:
-
-    var app = angular.module('app', ['ui-select']);
-
-    app.config(function(uiSelectConfig) {
-      uiSelectConfig.theme = 'bootstrap';
-    });
-    
-or as a property on the select element like:
-
-    <ui-select ng-model="animal.id" theme="bootstrap">
-        ...
-    </ui-select>
-
-### Global Config Options
-
-You can set some options at the global level using the `uiSelectConfig` constant like:
-
-    app.config(function(uiSelectConfig) {
-      uiSelectConfig.theme = 'bootstrap';
-      uiSelectConfig.resetSearchInput = true;
-    });
-
-
 ### Attributes
 
 | option | description | value |
@@ -55,6 +17,88 @@ You can set some options at the global level using the `uiSelectConfig` constant
 | `on-remove` | Occurs when an item was removed | `on-remove="someFunction($item, $model)"` |
 | `on-select` | Occurs when an item was selected | `on-select="someFunction($item, $model)"` |
 
+### Themes
+
+ui-select has the following themes:
+
+- `bootstrap` inspired from the popular [bootstrap framework](http://getbootstrap.com/).
+- `select2` inspired from [select2](http://ivaynberg.github.io/select2/) jQuery widget
+- `selectize` inspired from [selectize](http://brianreavis.github.io/selectize.js/) jQuery widget
+
+Themes can be set at a global level using a provider:
+
+    var app = angular.module('app', ['ui-select']);
+
+    app.config(function(uiSelectConfig) {
+      uiSelectConfig.theme = 'bootstrap';
+    });
+    
+or as a property on the select element like:
+
+    <ui-select ng-model="animal.id" theme="bootstrap">
+        ...
+    </ui-select>
+
+#### Themes: Bootstrap
+
+If you already use Bootstrap, this theme will save you a lot of CSS code compared to the Select2 and Selectize themes.
+
+Bower:
+- `bower install bootstrap`
+- `<link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap.css">`
+- Or the [LESS](http://lesscss.org/) version: `@import "bower_components/bootstrap/less/bootstrap.less";`
+
+[Bootstrap CDN](http://www.bootstrapcdn.com/):
+- `<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.css">`
+
+Configuration:
+```JavaScript
+app.config(function(uiSelectConfig) {
+  uiSelectConfig.theme = 'bootstrap';
+});
+```
+
+#### Themes: Select2
+
+Bower:
+- `bower install select2#~3.4.5`
+- `<link rel="stylesheet" href="bower_components/select2/select2.css">`
+
+[cdnjs](http://cdnjs.com/):
+- `<link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/select2/3.4.5/select2.css">`
+
+Configuration:
+```JavaScript
+app.config(function(uiSelectConfig) {
+  uiSelectConfig.theme = 'select2';
+});
+```
+
+#### Themes: Selectize
+
+Bower:
+- `bower install selectize#~0.8.5`
+- `<link rel="stylesheet" href="bower_components/selectize/dist/css/selectize.default.css">`
+- Or the [LESS](http://lesscss.org/) version: `@import "bower_components/selectize/dist/less/selectize.default.less";`
+
+[cdnjs](http://cdnjs.com/):
+- `<link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/selectize.js/0.8.5/css/selectize.default.css">`
+
+Configuration:
+```JavaScript
+app.config(function(uiSelectConfig) {
+  uiSelectConfig.theme = 'selectize';
+});
+```
+
+### Global Config Options
+
+You can set some options at the global level using the `uiSelectConfig` constant like:
+
+    app.config(function(uiSelectConfig) {
+      uiSelectConfig.theme = 'bootstrap';
+      uiSelectConfig.resetSearchInput = true;
+    });
     
 ### Examples: Multiple Selection
 
