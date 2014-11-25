@@ -22,7 +22,7 @@ Just to throw it all somewhere
 
 Options(?):
 * [x] Close on selection
-* [ ] Multi-select (tagging) & single-select
+* [x] Multi-select (tagging) & single-select
 * [ ] Custom sorting / matching / filtering
 * [ ] opt-out on Android/iOS devices 
 
