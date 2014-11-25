@@ -10,7 +10,7 @@ The `ui-select` directive is the main directive of the module.
 | `theme` | Style of control, see themes section | string |
 | `ng-model` | Object bound to control | string,number,array |
 | `tagging` | Enable tagging mode (add new items on the fly). Accepts an optional string which is a scope function. Function will be passed the new item string value and should return an object which is the transformed value to be pushed to the items array. | string |
-| `tagging-label` | Set a label for tags that appear in the dropdown. Expects a string or `false`.  If `false`, then tagging happens without new items appearing in the dropdown. | string,boolean |
+| `tagging-label` | Set a label for tags that appear in the dropdown. Expects a string or `false`.  If `false`, then tagging happens without new items appearing in the dropdown. If empty or undeclared, `tagging-label` defaults to `(new)` | string,boolean |
 | `tagging-tokens` | Specify keyboard keys that will trigger creation of a new tag. Multiple keys can be separated by a pipe `|`, `SPACE` is declaration for literal spacebar. (Defaults to `ENTER` and `,`) | string |
 
 ### Events
