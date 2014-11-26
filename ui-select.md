@@ -20,6 +20,15 @@ The `ui-select` directive is the main directive of the module.
 | `on-remove` | Occurs when an item was removed | `on-remove="someFunction($item, $model)"` |
 | `on-select` | Occurs when an item was selected | `on-select="someFunction($item, $model)"` |
 
+### Global Config Options
+
+You can set some options at the global level using the `uiSelectConfig` constant like:
+
+    app.config(function(uiSelectConfig) {
+      uiSelectConfig.theme = 'bootstrap';
+      uiSelectConfig.resetSearchInput = true;
+    });
+
 ### Themes
 
 ui-select has the following themes:
@@ -93,15 +102,6 @@ app.config(function(uiSelectConfig) {
   uiSelectConfig.theme = 'selectize';
 });
 ```
-
-### Global Config Options
-
-You can set some options at the global level using the `uiSelectConfig` constant like:
-
-    app.config(function(uiSelectConfig) {
-      uiSelectConfig.theme = 'bootstrap';
-      uiSelectConfig.resetSearchInput = true;
-    });
     
 ### Examples: Multiple Selection
 
@@ -118,6 +118,17 @@ in the `ui-select-match` element you need to change your naming to match your se
     </ui-select-match>
 
 note the `$item` usage instead of `$select.selected.name` like in a our single item implementation.
+
+### Examples: Tagging
+
+#### Simple Tagging
+
+    <ui-select multiple tagging tagging-label="(custom 'new' label)" ng-model="multipleDemo.colors">
+	<ui-select-match placeholder="Select colors...">{{$item}}</ui-select-match>
+	<ui-select-choices repeat="color in availableColors | filter:$select.search">
+	    {{color}}
+	</ui-select-choices>
+    </ui-select>
 
 ### Examples: Async
 
