@@ -121,7 +121,7 @@ note the `$item` usage instead of `$select.selected.name` like in a our single i
 
 ### Examples: Tagging
 
-#### Simple Tagging
+##### Simple String Tags with Custom Tag Label
 
     <ui-select multiple tagging tagging-label="(custom 'new' label)" ng-model="multipleDemo.colors">
 	<ui-select-match placeholder="Select colors...">{{$item}}</ui-select-match>
