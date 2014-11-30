@@ -39,7 +39,7 @@ ui-select has the following themes:
 
 Themes can be set at a global level using a provider:
 
-    var app = angular.module('app', ['ui-select']);
+    var app = angular.module('app', ['ui.select']);
 
     app.config(function(uiSelectConfig) {
       uiSelectConfig.theme = 'bootstrap';
