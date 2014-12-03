@@ -5,6 +5,7 @@ The `ui-select` directive is the main directive of the module.
 | option | description | value |
 |---|---|---|
 | `ng-disabled` | Control is disabled | boolean |
+| `close-on-select` | Closes a multi-select upon selection | boolean |
 | `search-enabled` | Search is enabled | boolean |
 | `reset-search-input` | Clears the search box after selecting an option | boolean |
 | `theme` | Style of control, see themes section | string |
