@@ -4,7 +4,7 @@ The `ui-select-match` is the select value(s) directive.
 |---|---|---|
 | `placeholder` | Default text when no selection active | string |
 | `allow-clear` | Allows you to clear the current value | boolean |
-| `ui-locked-choice` | Lock a choice in the multi-select selected options | expression |
+| `ui-lock-choice ` | Lock a choice in the multi-select selected options | expression |
 
 ### Example: Lock Selected Choices
 
