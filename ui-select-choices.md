@@ -3,7 +3,7 @@ The `ui-select-choices` is what the `option` tag is to a html select element.
 ### Attributes
 | option | description | value |
 |---|---|---|
-| `group-by` | Group by epxression | expression |
+| `group-by` | Group by expression | expression |
 | `ui-disable-choice` | Disable a choice in the menu | expression |
 
 
