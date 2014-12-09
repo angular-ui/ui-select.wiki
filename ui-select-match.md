@@ -8,10 +8,10 @@ The `ui-select-match` is the select value(s) directive.
 
 ### Example: Lock Selected Choices
 
-In case that you need to lock certain option that is selected in a multiselect so that they can't be removed by the interface, you can use `ui-locked-choice` attribute to pass an expression to check.  For example:
+In case that you need to lock certain option that is selected in a multiselect so that they can't be removed by the interface, you can use `ui-lock-choice` attribute to pass an expression to check.  For example:
 
     <ui-select ng-model="model.people">
-        <ui-select-match ui-locked-choice="$item.status == 'inactive'">{{$item.name}}</ui-select-match>
+        <ui-select-match ui-lock-choice="$item.status == 'inactive'">{{$item.name}}</ui-select-match>
         <ui-select-choices  repeat="value.id as value in options | filter: $select.search">
             <div ng-bind-html="value.name | highlight: $select.search"></div>
         </ui-select-choices>
