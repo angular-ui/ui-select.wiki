@@ -76,3 +76,31 @@ Example usage:
             <div ng-bind-html="item.name | highlight: $select.search"></div>
         </ui-select-choices>
     </ui-select>
+
+### Example: Repeat Filters
+
+If you are using the `ui-select-match` search feature, its important to realize all the examples will match ANY property in the object.  So given an example like:
+
+    <ui-select ng-model="card.id">
+        <ui-select-match>{{$select.selected.name}}</ui-select-match>
+        <ui-select-choices repeat="item.id as item in users | filter: $select.search">
+            <div ng-bind-html="item.name | highlight: $select.search"></div>
+        </ui-select-choices>
+    </ui-select>
+
+and the `users` object looks like:
+
+    [{ name: 'Dan', description: 'Dan is a loser', id: 1234 }]
+
+if you type 'loser' it will pull up 'Dan' but NOT highlight anything since we highlight the display the name.  You can easily restrict the filter by adding a property name to the filter like:
+
+    <ui-select ng-model="card.id">
+        <ui-select-match>{{$select.selected.name}}</ui-select-match>
+        <ui-select-choices repeat="item.id as item in users | filter: { name: $select.search }">
+            <div ng-bind-html="item.name | highlight: $select.search"></div>
+        </ui-select-choices>
+    </ui-select>
+
+The demo page has some more great examples for OR filters.  [Check it out](http://plnkr.co/edit/a3KlK8dKH3wwiiksDSn2?p=preview).
+
+See [Angular Documentation](https://docs.angularjs.org/api/ng/filter/filter) for more info on filters.
