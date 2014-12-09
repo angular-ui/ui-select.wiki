@@ -101,6 +101,4 @@ if you type 'loser' it will pull up 'Dan' but NOT highlight anything since we hi
         </ui-select-choices>
     </ui-select>
 
-The demo page has some more great examples for OR filters.  [Check it out](http://plnkr.co/edit/a3KlK8dKH3wwiiksDSn2?p=preview).
-
-See [Angular Documentation](https://docs.angularjs.org/api/ng/filter/filter) for more info on filters.
+The [demo page](http://plnkr.co/edit/a3KlK8dKH3wwiiksDSn2?p=preview) has a good example for OR filters or check out the [Angular Documentation](https://docs.angularjs.org/api/ng/filter/filter) for more info on filters.
