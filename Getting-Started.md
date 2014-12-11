@@ -1,6 +1,7 @@
 ### Requirements
 
 - Angular >=1.2
+- ngSanitize module
 - jQuery ( optional for older browser support )
 
 Browser compatibility starting at Internet Explorer 8 and Firefox 3.6.
@@ -47,4 +48,4 @@ in your application.  For RequireJS your setup might look like:
     
 Include the module in your application.
 
-    var module = angular.module('myapp', ['ui.select']);
+    var module = angular.module('myapp', ['ui.select', 'ngSanitize']);
