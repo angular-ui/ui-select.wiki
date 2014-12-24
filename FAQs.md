@@ -54,4 +54,8 @@ You should write instead:
 Or:
 ```HTML
 <div ng-bind-html="person.age.toString() | highlight: $select.search"></div>
+
+Or:
+```HTML
+<div ng-bind-html="String(person.age) | highlight: $select.search"></div>
     
