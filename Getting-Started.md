@@ -11,7 +11,7 @@ Browser compatibility starting at Internet Explorer 8 and Firefox 3.6.
 
 via bower:
 
-    bower install ui-select
+    bower install angular-ui-select
     
 reference the scripts 
 
