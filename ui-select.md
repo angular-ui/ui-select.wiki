@@ -122,6 +122,28 @@ in the `ui-select-match` element you need to change your naming to match your se
 
 note the `$item` usage instead of `$select.selected.name` like in a our single item implementation.
 
+If you wish to do multi-selection with complex object types, you can use the `track-by` expression to define the primary key.  Example:
+
+	model.selected = { 
+		name: 'Samantha',  
+		email: 'something different than array source',  
+		group: 'bar', 
+		age: 30 
+	};
+
+with the following ui-select markup:
+
+	<ui-select ng-model="model.selected">
+		<ui-select-match placeholder="Pick one...">{{$select.selected.name}}</ui-select-match>
+		<ui-select-choices repeat="person in people | filter: $select.search track by person.name">
+			<div ng-bind-html="person.name | highlight: $select.search"></div>
+			<div ng-bind-html="person.email | highlight: $select.search"></div>
+		</ui-select-choices>
+	</ui-select>'
+
+For more information, see [the PR](https://github.com/angular-ui/ui-select/pull/256).
+
+
 ### Examples: Tagging
 
 ###### Simple String Tags with Custom Tag Label
