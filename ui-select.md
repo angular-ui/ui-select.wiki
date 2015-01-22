@@ -122,6 +122,8 @@ in the `ui-select-match` element you need to change your naming to match your se
 
 note the `$item` usage instead of `$select.selected.name` like in a our single item implementation.
 
+###### Multi-select with complex objects
+
 If you wish to do multi-selection with complex object types, you can use the `track-by` expression to define the primary key.  Example:
 
 	model.selected = { 
