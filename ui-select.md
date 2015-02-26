@@ -157,6 +157,8 @@ For more information, see [the PR](https://github.com/angular-ui/ui-select/pull/
 	</ui-select-choices>
     </ui-select>
 
+Feel free to refer to this example on Plnkr for more options: http://plnkr.co/edit/m1SQXUxftBLQtitng1f0
+
 ### Examples: Async
 
      <ui-select-choices repeat="address in addresses track by $index"
