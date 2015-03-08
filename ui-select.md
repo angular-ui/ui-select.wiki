@@ -25,10 +25,12 @@ The `ui-select` directive is the main directive of the module.
 
 You can set some options at the global level using the `uiSelectConfig` constant like:
 
-    app.config(function(uiSelectConfig) {
-      uiSelectConfig.theme = 'bootstrap';
-      uiSelectConfig.resetSearchInput = true;
-    });
+```JavaScript
+app.config(function(uiSelectConfig) {
+  uiSelectConfig.theme = 'bootstrap';
+  uiSelectConfig.resetSearchInput = true;
+});
+```
 
 ### Themes
 
@@ -40,11 +42,13 @@ ui-select has the following themes:
 
 Themes can be set at a global level using a provider:
 
-    var app = angular.module('app', ['ui.select']);
+```JavaScript
+var app = angular.module('app', ['ui.select']);
 
-    app.config(function(uiSelectConfig) {
-      uiSelectConfig.theme = 'bootstrap';
-    });
+app.config(function(uiSelectConfig) {
+  uiSelectConfig.theme = 'bootstrap';
+});
+```
     
 or as a property on the select element like:
 
@@ -124,12 +128,14 @@ note the `$item` usage instead of `$select.selected.name` like in a our single i
 
 If you wish to do multi-selection with complex object types, you can use the `track-by` expression to define the primary key.  Example:
 
-	model.selected = { 
-		name: 'Samantha',  
-		email: 'something different than array source',  
-		group: 'bar', 
-		age: 30 
-	};
+```JavaScript
+model.selected = { 
+  name: 'Samantha',  
+  email: 'something different than array source',  
+  group: 'bar', 
+  age: 30 
+};
+```
 
 with the following ui-select markup:
 
@@ -159,6 +165,7 @@ Feel free to refer to this example on Plnkr for more options: http://plnkr.co/ed
 
 ### Examples: Async
 
-     <ui-select-choices repeat="address in addresses track by $index"
+    <ui-select-choices repeat="address in addresses track by $index"
              refresh="refreshAddresses($select.search)"
              refresh-delay="0">
+    </ui-select-choices>
