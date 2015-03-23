@@ -1,6 +1,6 @@
 ### Requirements
 
-- Angular >=1.2
+- Angular >=1.2.18
 - ngSanitize module
 - jQuery ( optional for older browser support )
 
