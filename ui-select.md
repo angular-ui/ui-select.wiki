@@ -169,3 +169,14 @@ Feel free to refer to this example on Plnkr for more options: http://plnkr.co/ed
              refresh="refreshAddresses($select.search)"
              refresh-delay="0">
     </ui-select-choices>
+
+```JavaScript
+    $scope.refreshAddresses = function(address) {
+        var params = {address: address, sensor: false};
+
+        return $http.get('http://maps.googleapis.com/maps/api/geocode/json', {params: params})
+            .then(function(response) {
+                $scope.addresses = response.data.results
+            });
+    };
+```
