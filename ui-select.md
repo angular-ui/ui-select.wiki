@@ -5,6 +5,7 @@ The `ui-select` directive is the main directive of the module.
 | option | description | value |
 |---|---|---|
 | `close-on-select` | Closes a multi-select upon selection | boolean |
+| `append-to-body` | Appends the dropdown to the box vs relative | boolean |
 | `ng-disabled` | Control is disabled | boolean |
 | `ng-model` | Object bound to control | string,number,array |
 | `search-enabled` | Search is enabled | boolean |
@@ -29,6 +30,7 @@ You can set some options at the global level using the `uiSelectConfig` constant
 app.config(function(uiSelectConfig) {
   uiSelectConfig.theme = 'bootstrap';
   uiSelectConfig.resetSearchInput = true;
+  uiSelectConfig.appendToBody = true;
 });
 ```
 
