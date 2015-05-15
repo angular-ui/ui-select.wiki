@@ -15,8 +15,8 @@ via bower:
     
 reference the scripts 
 
-- `bower_components/ui-select/dist/select.js`
-- `bower_components/ui-select/dist/select.css` 
+- `bower_components/angular-ui-select/dist/select.js`
+- `bower_components/angular-ui-select/dist/select.css` 
 
 for IE8 / FF3.6 support you must include:
 
