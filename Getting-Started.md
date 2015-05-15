@@ -39,7 +39,7 @@ in your application.  For RequireJS your setup might look like:
     require.config({
         paths: {
             'angular': 'bower_components/angular/angular',
-            'angular-ui-select': 'bower_components/ui-select/dist/select'
+            'angular-ui-select': 'bower_components/angular-ui-select/dist/select'
         },
         shim: {
             'angular-ui-select': ['angular']
