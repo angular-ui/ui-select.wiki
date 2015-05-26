@@ -9,7 +9,13 @@ Browser compatibility starting at Internet Explorer 8 and Firefox 3.6.
 
 ### Installing
 
-via bower:
+There are multiple ways of adding the required files:
+
+1) Clone, build the repository, and include the files
+
+2) Link to a [CDN](https://cdnjs.com/libraries/angular-ui-select)
+
+3) Install via Bower and include files
 
     bower install angular-ui-select
     
@@ -18,7 +24,9 @@ reference the scripts
 - `bower_components/angular-ui-select/dist/select.js`
 - `bower_components/angular-ui-select/dist/select.css` 
 
-for IE8 / FF3.6 support you must include:
+---
+
+For IE8 / FF3.6 support you must include:
 
       <!--
         IE8 support, see AngularJS Internet Explorer Compatibility http://docs.angularjs.org/guide/ie
@@ -34,7 +42,7 @@ for IE8 / FF3.6 support you must include:
         </script>
       <![endif]-->
 
-in your application.  For RequireJS your setup might look like:
+For RequireJS, your setup might look like:
 
     require.config({
         paths: {
@@ -45,7 +53,8 @@ in your application.  For RequireJS your setup might look like:
             'angular-ui-select': ['angular']
         }
     });
-    
-Include the module in your application.
+
+
+Include the ui.select and ngSanitize modules in your application
 
     var module = angular.module('myapp', ['ui.select', 'ngSanitize']);
