@@ -59,4 +59,8 @@ Or:
 Or:
 ```HTML
 <div ng-bind-html="String(person.age) | highlight: $select.search"></div>
-    
+```
+
+### How do I stop the drop-down from getting cut off by the bottom of my Bootstrap modal / container with `overflow: hidden`?
+
+Add `append-to-body="true"` to the `ui-select` tag. See the [`ui-select` directive wiki page](https://github.com/angular-ui/ui-select/wiki/ui-select).
