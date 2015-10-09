@@ -109,7 +109,7 @@ The [demo page](http://plnkr.co/edit/5pWPKGSQfGejuEflDNuF?p=preview) has a good 
 
 ## Example: Iterating over objects
 
-Use objects for iterating instead of Arrays.  [Demo here(http://plnkr.co/edit/9DsLidTZR7RJDEq6PW0H?p=preview)
+Use objects for iterating instead of Arrays.  [Demo here](http://plnkr.co/edit/9DsLidTZR7RJDEq6PW0H?p=preview)
 
     <ui-select ng-model="person.selectedValue" title="Choose a person">
       <ui-select-match placeholder="Select a person in the list or search his name/age...">{{$select.selected.value.name}}</ui-select-match>
