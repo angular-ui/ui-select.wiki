@@ -106,3 +106,44 @@ if you type 'loser' it will pull up 'Dan' but NOT highlight anything since we hi
     </ui-select>
 
 The [demo page](http://plnkr.co/edit/5pWPKGSQfGejuEflDNuF?p=preview) has a good example for OR filters or check out the [Angular Documentation](https://docs.angularjs.org/api/ng/filter/filter) for more info on filters.
+
+## Example: Iterating over objects
+
+Use objects for iterating instead of Arrays.  [Demo here(http://plnkr.co/edit/9DsLidTZR7RJDEq6PW0H?p=preview)
+
+    <ui-select ng-model="person.selectedValue" title="Choose a person">
+      <ui-select-match placeholder="Select a person in the list or search his name/age...">{{$select.selected.value.name}}</ui-select-match>
+      <ui-select-choices repeat="person.value as (key, person) in peopleObj | filter: {'value':$select.search}">
+        <div ng-bind-html="person.value.name | highlight: $select.search"></div>
+        <small>
+          email: {{person.value.email}}
+          age: <span ng-bind-html="''+person.value.age | highlight: $select.search"></span>
+        </small>
+      </ui-select-choices>
+    </ui-select>
+
+### Using single property for binding
+
+    <ui-select ng-model="person.selectedSingle" title="Choose a person">
+      <ui-select-match placeholder="Select a person in the list or search his name/age...">{{$select.selected.value.name}}</ui-select-match>
+      <ui-select-choices repeat="person.value.name as (key, person) in peopleObj | filter: {'value':$select.search}">
+        <div ng-bind-html="person.value.name | highlight: $select.search"></div>
+        <small>
+          email: {{person.value.email}}
+          age: <span ng-bind-html="''+person.value.age | highlight: $select.search"></span>
+        </small>
+      </ui-select-choices>
+    </ui-select>
+
+### Using key for binding
+
+    <ui-select ng-model="person.selectedSingleKey" title="Choose a person">
+      <ui-select-match placeholder="Select a person in the list or search his name/age...">{{$select.selected.value.name}}</ui-select-match>
+      <ui-select-choices repeat="person.key as (key, person) in peopleObj | filter: {'value':$select.search}">
+        <div ng-bind-html="person.value.name | highlight: $select.search"></div>
+        <small>
+          email: {{person.value.email}}
+          age: <span ng-bind-html="''+person.value.age | highlight: $select.search"></span>
+        </small>
+      </ui-select-choices>
+    </ui-select>
