@@ -161,10 +161,10 @@ You can specify a limit on the number of tags allowed in a multiple selection ta
 ###### No more than 3 tags allowed to be chosen
 
     <ui-select multiple limit="3" tagging ng-model="LimitedResult.selectedItems">
-	<ui-select-match placeholder="Select colors...">{{$item}}</ui-select-match>
-	<ui-select-choices repeat="thisItem in listOfItems | filter:$select.search">
-	    {{thisItem}}
-	</ui-select-choices>
+        <ui-select-match placeholder="Select up to 3 items">{{$item}}</ui-select-match>
+        <ui-select-choices repeat="thisItem in listOfItems | filter:$select.search">
+            {{thisItem}}
+        </ui-select-choices>
     </ui-select>
 
 
