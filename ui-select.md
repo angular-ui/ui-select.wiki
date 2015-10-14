@@ -154,6 +154,20 @@ with the following ui-select markup:
 For more information, see [the PR](https://github.com/angular-ui/ui-select/pull/256).
 
 
+### Examples: Limits on Multiple Selection
+
+You can specify a limit on the number of tags allowed in a multiple selection tagging list using the `limit` attribute.
+
+###### No more than 3 tags allowed to be chosen
+
+    <ui-select multiple limit="3" tagging ng-model="LimitedResult.selectedItems">
+	<ui-select-match placeholder="Select colors...">{{$item}}</ui-select-match>
+	<ui-select-choices repeat="thisItem in listOfItems | filter:$select.search">
+	    {{thisItem}}
+	</ui-select-choices>
+    </ui-select>
+
+
 ### Examples: Tagging
 
 ###### Simple String Tags with Custom Tag Label
