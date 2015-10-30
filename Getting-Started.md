@@ -58,3 +58,32 @@ For RequireJS, your setup might look like:
 Include the ui.select and ngSanitize modules in your application
 
     var module = angular.module('myapp', ['ui.select', 'ngSanitize']);
+
+### Basic example
+The most basic use of the directive in html ([plunker](http://plnkr.co/edit/K9alAMAzvUqCY7Or8RwY?p=preview))
+```html
+<ui-select ng-model="selectedItem">
+    <ui-select-match>
+        <span ng-bind="$select.selected.name"></span>
+    </ui-select-match>
+    <ui-select-choices repeat="item in (itemArray | filter: $select.search) track by item.id">
+        <span ng-bind="item.name"></span>
+    </ui-select-choices>
+</ui-select>
+```
+With a related angular controller:
+```javascript
+angular.module('app')
+.controller('ctrl', ['$scope', function ($scope){
+    $scope.itemArray = [
+        {id: 1, name: 'first'},
+        {id: 2, name: 'second'},
+        {id: 3, name: 'third'},
+        {id: 4, name: 'fourth'},
+        {id: 5, name: 'fifth'},
+    ];
+
+    $scope.selectedItem= $scope.itemArray[0];
+}]);
+```
+
