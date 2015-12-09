@@ -41,7 +41,7 @@ The function usage might look something like:
             return 'From N - Z';
     };
     
-The function is automatically invoked with the item you are iterating over. Its can be in the same group twice if the function matches them twice.
+The function is automatically invoked with the item you are iterating over. Items could be in the same group twice if the function matches them twice.
 
 To sort the groups, the items must already be in order with each type in the proper index given their sort attribute.
 
