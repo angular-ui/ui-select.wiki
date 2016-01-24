@@ -83,7 +83,7 @@ Example usage:
 
 ### Example: Repeat Filters
 
-If you are using the `ui-select-match` search feature, its important to realize that most examples do generic property matching on the object your iterating.  So given an example like:
+If you are using the `ui-select-match` search feature, its important to realize that most examples do generic property matching on the object you're iterating.  So given an example like:
 
     <ui-select ng-model="card.id">
         <ui-select-match>{{$select.selected.name}}</ui-select-match>
