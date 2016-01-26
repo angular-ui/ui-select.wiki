@@ -52,7 +52,7 @@ If you have 2 groups that are represented in 2 different lists you must merge th
     }();
     
     $scope.groupFind = function(item){
-        return cities.indexOf(item) > -1 : "City" : "Country";
+        return cities.indexOf(item) > -1 ? "City" : "Country";
     };
     
     <ui-select ng-model="animal.names">
@@ -65,7 +65,7 @@ If you have 2 groups that are represented in 2 different lists you must merge th
 If you want some options to have groups and other not, return `undefined` as the group in the callback and those will be inserted without a group.  For example:
 
     $scope.groupFind = function(item){
-        return cities.indexOf(item) > -1 : "City" : undefined;
+        return cities.indexOf(item) > -1 ? "City" : undefined;
     };
 
 ### Example: Binding Single Property
