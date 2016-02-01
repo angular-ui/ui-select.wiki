@@ -62,7 +62,7 @@ Include the ui.select and ngSanitize modules in your application
 ### Basic example
 The most basic use of the directive in html ([plunker](http://plnkr.co/edit/K9alAMAzvUqCY7Or8RwY?p=preview))
 ```html
-<ui-select ng-model="selectedItem">
+<ui-select ng-model="selected.value">
     <ui-select-match>
         <span ng-bind="$select.selected.name"></span>
     </ui-select-match>
@@ -83,7 +83,7 @@ angular.module('app')
         {id: 5, name: 'fifth'},
     ];
 
-    $scope.selectedItem= $scope.itemArray[0];
+    $scope.selected = { value: $scope.itemArray[0] };
 }]);
 ```
 
