@@ -16,6 +16,7 @@ The `ui-select` directive is the main directive of the module.
 | `tagging-tokens` | Specify keyboard keys that will trigger creation of a new tag. Multiple keys can be separated by a pipe `|`, `SPACE` is declaration for literal spacebar. (Defaults to `ENTER` and `,`) | string | [',','ENTER'] |
 | `autofocus` | Automatically get focus when loaded. | boolean | false |
 | `focus-on` | Define a scope event name to listen (e.g. focus-on='SomeEventName')| string | |
+| `skip-focusser` | Set to true to skip the focusser after selecting an item. | boolean | false |
 
 ### Events
 
