@@ -202,6 +202,8 @@ function MyCtrl(){
 }
 ```
 
+**Note: ** THe $select.search is the search input.
+
 ### Examples: Set focus
 
     <ui-select focus-on='SetFocus'>
