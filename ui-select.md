@@ -202,7 +202,7 @@ function MyCtrl(){
 }
 ```
 
-**Note: ** THe $select.search is the search input.
+**Note**: THe $select.search is the search input value.
 
 ### Examples: Set focus
 
