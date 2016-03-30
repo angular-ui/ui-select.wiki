@@ -3,4 +3,4 @@
 #### [3. ui-select-match Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-match)
 #### [4. ui-select-choices Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-choices)
 #### [5. FAQs](https://github.com/angular-ui/ui-select/wiki/FAQs)
-#### [6. Accessing `$select`](https://github.com/angular-ui/ui-select/wiki/Accessing-ui-select-Internals)
+#### [6. Accessing `$select`](https://github.com/angular-ui/ui-select/wiki/Accessing-$select)
