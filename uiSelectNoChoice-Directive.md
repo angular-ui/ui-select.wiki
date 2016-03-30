@@ -1,4 +1,4 @@
-The `ui-select-no-choice` directive is and must be an immediate child of the `ui-select` directive, and is displays its contents when no matches are found.
+The `ui-select-no-choice` directive must be an immediate child of the `ui-select` directive. It displays its contents when no matches are found.
 
 Example Usage
 
