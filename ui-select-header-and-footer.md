@@ -4,7 +4,7 @@ Use `ui-select-footer` to add a footer to the bottom of the dropdown list.
 
 Add one, or both as a child of `ui-select`.
 
-### Example Usage
+### Example: Basic Usage
 
 ```html
 <ui-select>
