@@ -17,6 +17,7 @@ The `ui-select` directive is the main directive of the module.
 | `autofocus` | Automatically get focus when loaded. | boolean | false |
 | `focus-on` | Define a scope event name to listen (e.g. focus-on='SomeEventName')| string | |
 | `skip-focusser` | Set to true to skip the focusser after selecting an item. | boolean | false |
+| `paste` | Accepts a string which is a scope function. The function will be passed the pasted text as a string.  | string ($scope function)| undefined |
 
 ### Events
 
