@@ -64,3 +64,18 @@ Or:
 ### How do I stop the drop-down from getting cut off by the bottom of my Bootstrap modal / container with `overflow: hidden`?
 
 Add `append-to-body="true"` to the `ui-select` tag. See the [`ui-select` directive wiki page](https://github.com/angular-ui/ui-select/wiki/ui-select).
+
+### Filter highlighter ruin words in some languages such as Persian and arabic
+
+You can use zwjHighlighter from following url: https://github.com/deadmann/AngularJSComponent
+It provided for persian language, and you may need to add your own language letters (only those who should stick to next letter) to the list of regex.
+'''
+function isZeroWidthJoiner(first, second){
+    //Get First Character and match Whitespaces
+    if(second.substr(0,1).match(/\s+/))
+      return false;
+
+    //TODO: MODIFY HERE
+    return !!first.substr(first.length>0?first.length-1:0).match(/[يئبپتجچحخسشصضطظعغفقکگلمنهی]/);
+  }
+'''
