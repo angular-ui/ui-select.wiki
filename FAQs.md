@@ -69,7 +69,7 @@ Add `append-to-body="true"` to the `ui-select` tag. See the [`ui-select` directi
 
 You can use zwjHighlighter from following url: https://github.com/deadmann/AngularJSComponent
 It provided for persian language, and you may need to add your own language letters (only those who should stick to next letter) to the list of regex.
-'''
+```JavaScript
 function isZeroWidthJoiner(first, second){
     //Get First Character and match Whitespaces
     if(second.substr(0,1).match(/\s+/))
@@ -78,4 +78,4 @@ function isZeroWidthJoiner(first, second){
     //TODO: MODIFY HERE
     return !!first.substr(first.length>0?first.length-1:0).match(/[يئبپتجچحخسشصضطظعغفقکگلمنهی]/);
   }
-'''
+```
