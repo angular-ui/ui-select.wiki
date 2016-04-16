@@ -24,3 +24,6 @@ Using it like so:
 Refer to the source code of [`uiSelectController`](https://github.com/angular-ui/ui-select/blob/master/src/uiSelectController.js) to see what is functionality is available through this API. 
 
 If you feel your directive may be useful to others, feel free to submit it is as a Pull Request for consideration for inclusion in the library.
+
+### Examples
+1. [Select active item on Blur](https://github.com/angular-ui/ui-select/issues/1544#issuecomment-204028310)
