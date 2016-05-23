@@ -22,8 +22,8 @@ There are multiple ways of adding the required files:
     
 reference the scripts 
 
-- `bower_components/ui-select/dist/select.js`
-- `bower_components/ui-select/dist/select.css` 
+- `bower_components/angular-ui-select/dist/select.js`
+- `bower_components/angular-ui-select/dist/select.css` 
 
 ---
 
