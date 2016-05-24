@@ -88,3 +88,4 @@ angular.module('app')
 }]);
 ```
 
+_Note: Including additional stylesheets is required, depending on which theme is used, in order to have ui-select render as a dropdown box. The examples show which resources to use._
