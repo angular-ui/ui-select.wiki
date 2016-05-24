@@ -97,7 +97,7 @@ and the `users` object looks like:
 
     [{ name: 'Dan', description: 'Dan is a winner', id: 1234 }]
 
-if you type 'winner' it will pull up 'Dan' but NOT highlight anything since we highlight the display the name.  You can easily restrict the filter by adding a property name to the filter like:
+if you type 'winner' it will pull up 'Dan' but NOT highlight anything since we highlight the display name.  You can easily restrict the filter by adding a property name to the filter like:
 
     <ui-select ng-model="card.id">
         <ui-select-match>{{$select.selected.name}}</ui-select-match>
