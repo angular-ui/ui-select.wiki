@@ -171,6 +171,19 @@ You can specify a limit on the number of tags allowed in a multiple selection ta
     </ui-select>
 
 
+### Examples: Disabling Instead of Removing Selected Items in Multiple Selection
+
+By default, a multiple selection list will remove items from the dropdown when they are
+selected. Available in version v0.17.2 or greater, setting the attribute `remove-selected="false"`
+on multiple selection will _disable_ these items rather than remove them:
+
+<img width="239" alt="remove-selected example screen shot" src="https://cloud.githubusercontent.com/assets/382242/14624543/8759f38a-0590-11e6-9a02-a87e15263f44.png">
+
+In the image above, `id` would have been removed from the dropdown with the default behavior.
+With `remove-selected="false"`, it is still in the dropdown, but disabled because it is already
+selected.
+
+
 ### Examples: Tagging
 
 ###### Simple String Tags with Custom Tag Label
