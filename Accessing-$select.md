@@ -27,3 +27,4 @@ If you feel your directive may be useful to others, feel free to submit it is as
 
 ### Examples
 1. [Select active item on Blur](https://github.com/angular-ui/ui-select/issues/1544#issuecomment-204028310)
+2. [Placeholder Always Visible](https://github.com/angular-ui/ui-select/pull/1433#issuecomment-225011882)
