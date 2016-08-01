@@ -3,5 +3,6 @@
 #### [3. ui-select-match Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-match)
 #### [4. ui-select-choices Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-choices)
 #### [5. ui-select-no-choice Directive](https://github.com/angular-ui/ui-select/wiki/ui-select-no-choice)
-#### [6. FAQs](https://github.com/angular-ui/ui-select/wiki/FAQs)
-#### [7. Accessing `$select`](https://github.com/angular-ui/ui-select/wiki/Accessing-$select)
+#### [6. uis-open-close Directive](https://github.com/angular-ui/ui-select/wiki/uis-open-close)
+#### [7. FAQs](https://github.com/angular-ui/ui-select/wiki/FAQs)
+#### [8. Accessing `$select`](https://github.com/angular-ui/ui-select/wiki/Accessing-$select)
