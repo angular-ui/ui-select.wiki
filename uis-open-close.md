@@ -1,5 +1,5 @@
 ### `uis-open-close`
-> available in 0.19.2
+> available in 0.19.0
 
 The `uis-open-close` directive allows a callback to be defined that is called whenever the dropdown is opened or closed.
 
