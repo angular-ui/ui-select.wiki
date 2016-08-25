@@ -10,7 +10,7 @@ The `ui-select-choices` is what the `option` tag is to a html `select` element.
 | `refresh-delay` | If the `refresh` attribute is present, the default delay is set to `1000`.  Override this by setting a millisecond value via `refresh-delay` | integer |
 | `minimum-input-length` | Minimum characters required before `refresh` function is triggered | integer (or interpolated expression: `{{ 1 + 1 }}`) | 
 | `position` | Define where the dropdown should open. 'up', 'down' or 'auto'. | string |
-
+| `repeat` | Specify the list of items to provide as choices. Syntax is similar to `ngRepeat` and `ngOptions`. *([Usage warning](https://github.com/angular-ui/ui-select/wiki/ui-select-choices/_edit#warning-select-as-and-track-by))* | expression
 
 ### Events
 | event name | description | example |
@@ -148,3 +148,52 @@ Use objects for iterating instead of Arrays.  [Demo here](http://plnkr.co/edit/9
         </small>
       </ui-select-choices>
     </ui-select>
+
+### WARNING: `select as` and `track by`
+
+Note that using `select as` and `track by` may result in a broken `ui-select`. Only one or other should be used. 
+
+The following is copied from angular's ngOptions documentation and applies to `ui-select-choices` `repeat` attrbute.
+>###`select` **`as`** and **`track by`**
+
+>  Be careful when using `select` **`as`** and **`track by`** in the same expression.
+>  
+>  Given this array of items on the $scope:
+>  
+>  ```js
+>  $scope.items = [{
+>    id: 1,
+>    label: 'aLabel',
+>    subItem: { name: 'aSubItem' }
+>  }, {
+>    id: 2,
+>    label: 'bLabel',
+>    subItem: { name: 'bSubItem' }
+>  }];
+>   ```
+>  
+>  This will work:
+>  
+>  ```html
+>  <select ng-options="item as item.label for item in items track by item.id" ng-model="selected"></select>
+>  ```
+>  ```js
+>  $scope.selected = $scope.items[0];
+>  ```
+>  
+>  but this will not work:
+>  
+>  ```html
+>  <select ng-options="item.subItem as item.label for item in items track by item.id" ng-model="selected"></select>
+>  ```
+>  ```js
+>  $scope.selected = $scope.items[0].subItem;
+>  ```
+>  
+>  In both examples, the **`track by`** expression is applied successfully to each `item` in the
+>  `items` array. Because the selected option has been set programmatically in the controller, the
+>  **`track by`** expression is also applied to the `ngModel` value. In the first example, the
+>  `ngModel` value is `items[0]` and the **`track by`** expression evaluates to `items[0].id` with
+>  no issue. In the second example, the `ngModel` value is `items[0].subItem` and the **`track by`**
+>  expression evaluates to `items[0].subItem.id` (which is undefined). As a result, the model value
+>  is not matched against any `<option>` and the `<select>` appears as having no selected value.
