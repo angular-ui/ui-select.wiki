@@ -3,7 +3,7 @@
 - Angular >=1.2.18
 - ngSanitize module
 - jQuery ( optional for older browser support )
-- Bootstrap/Select2/Selectize CSS as appropriate
+- Bootstrap (v3)/Select2/Selectize CSS as appropriate
 
 Browser compatibility starting at Internet Explorer 8 and Firefox 3.6.
 
