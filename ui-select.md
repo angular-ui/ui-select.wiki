@@ -19,6 +19,9 @@ The `ui-select` directive is the main directive of the module.
 | `skip-focusser` | Set to true to skip the focusser after selecting an item. | boolean | false |
 | `paste` | Accepts a string which is a scope function. The function will be passed the pasted text as a string.  | string ($scope function)| undefined |
 | [`limit`](https://github.com/angular-ui/ui-select/pull/1110) | Limits the number of selected items in multiple select mode | integer | undefined |
+| `spinner-enabled` | Sets the spinner enabled when using the refresh function | string, boolean| false |
+| `spinner-class` | Sets the spinner css class. Default it will have its own style but can be overridden using this. | string | `glyphicon-refresh ui-select-spin` |
+
 
 ### Events
 
