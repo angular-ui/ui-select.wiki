@@ -79,3 +79,15 @@ function isZeroWidthJoiner(first, second){
     return !!first.substr(first.length>0?first.length-1:0).match(/[يئبپتجچحخسشصضطظعغفقکگلمنهی]/);
   }
 ```
+
+### Highlight filter doesn't support special characters (like accents)
+
+Here is a gist with a highlight filter with accent support: https://gist.github.com/juannorris/fa32fb015acd1496c6dfd55b5359a1f9
+
+Which you can then use as:
+
+```HTML
+<div ng-bind-html="(name | customHighlight: $select.search) | trustAsHTML"></div>
+```
+
+The filter should be able to support any special characters you need, by updating the `normalize` function accordingly.
