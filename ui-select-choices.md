@@ -10,7 +10,7 @@ The `ui-select-choices` is what the `option` tag is to a html `select` element.
 | `refresh-delay` | If the `refresh` attribute is present, the default delay is set to `1000`.  Override this by setting a millisecond value via `refresh-delay` | integer |
 | `minimum-input-length` | Minimum characters required before `refresh` function is triggered | integer (or interpolated expression: `{{ 1 + 1 }}`) | 
 | `position` | Define where the dropdown should open. 'up', 'down' or 'auto'. | string |
-| `repeat` | Specify the list of items to provide as choices. Syntax is similar to `ngRepeat` and `ngOptions`. *([Usage warning](https://github.com/angular-ui/ui-select/wiki/ui-select-choices/#warning-select-as-and-track-by))* | expression
+| `repeat` | Specify the list of items to provide as choices. Syntax is similar to `ngRepeat`. | expression
 
 ### Events
 | event name | description | example |
