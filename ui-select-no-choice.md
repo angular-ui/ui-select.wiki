@@ -1,6 +1,6 @@
 ### `ui-select-no-choice`
 
-This directive was created in [PR #1101][pr] and included in v. 0.17.1
+This directive was created in [PR #1011][pr] and included in v. 0.17.1
 
 The `ui-select-no-choice` directive must be an immediate child of the `ui-select` directive. It displays its contents when no matches are found.
 
