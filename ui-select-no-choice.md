@@ -18,4 +18,4 @@ Example usage:
 </ui-select>
 ```
 
-[pr]: https://github.com/angular-ui/ui-select/pull/1101
+[pr]: https://github.com/angular-ui/ui-select/pull/1011
