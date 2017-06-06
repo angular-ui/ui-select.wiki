@@ -21,6 +21,7 @@ The `ui-select` directive is the main directive of the module.
 | [`limit`](https://github.com/angular-ui/ui-select/pull/1110) | Limits the number of selected items in multiple select mode | integer | undefined |
 | `spinner-enabled` | Sets the spinner enabled when using the refresh function | boolean| false |
 | `spinner-class` | Sets the spinner css class. Default it will have its own style but can be overridden using this. | string | `glyphicon-refresh ui-select-spin` |
+| `input-id` | Sets the input `id` so it can be `<label>led` | string | undefined
 
 
 ### Events
