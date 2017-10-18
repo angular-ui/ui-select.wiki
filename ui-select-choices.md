@@ -4,13 +4,14 @@ The `ui-select-choices` is what the `option` tag is to a html `select` element.
 | option | description | value |
 |---|---|---|
 | `group-by` | Group by expression | expression |
-| `group-filter` | Filter or sort groups by expression |expression |
+| `group-filter` | Filter or sort groups by expression | expression |
 | `ui-disable-choice` | Disable a choice in the menu | expression |
 | `refresh` | Define the source of data as an $http request. ui-select will call this function as dictated by the `refresh-delay` setting | string ($scope function) |
 | `refresh-delay` | If the `refresh` attribute is present, the default delay is set to `1000`.  Override this by setting a millisecond value via `refresh-delay` | integer |
 | `minimum-input-length` | Minimum characters required before `refresh` function is triggered | integer (or interpolated expression: `{{ 1 + 1 }}`) | 
 | `position` | Define where the dropdown should open. 'up', 'down' or 'auto'. | string |
 | `repeat` | Specify the list of items to provide as choices. Syntax is similar to `ngRepeat`. | expression
+| `ui-select-header-group-selectable` | Allow user to select header with group-by. The expression is used to disable or enable this feature | expression |
 
 ### Events
 | event name | description | example |
@@ -77,6 +78,17 @@ If you want some options to have groups and other not, return `undefined` as the
     $scope.groupFind = function(item){
         return cities.indexOf(item) > -1 ? "City" : undefined;
     };
+```
+
+If you want to allow user to select a group, you can add the ui-select-header-group-selectable directive. For example:
+
+```html
+    <ui-select ng-model="animal.names">
+        <ui-select-match>{{$select.selected.name}}</ui-select-match>
+        <ui-select-choices ui-select-header-group-selectable group-by="groupFind" repeat="value.id as value in animals | filter: $select.search">
+            <div ng-bind-html="value.name | highlight: $select.search"></div>
+        </ui-select-choices>
+    </ui-select>
 ```
 
 ### Example: Binding Single Property
