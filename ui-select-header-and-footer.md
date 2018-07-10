@@ -1,4 +1,4 @@
-## NOT IN CURRENT VERSION
+## IMPORTANT: NOT IN CURRENT VERSION
 
 
 Use `ui-select-header` to add a header to the top of the dropdown list.
