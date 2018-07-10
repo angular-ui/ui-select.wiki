@@ -1,3 +1,6 @@
+## NOT IN CURRENT VERSION
+
+
 Use `ui-select-header` to add a header to the top of the dropdown list.
 
 Use `ui-select-footer` to add a footer to the bottom of the dropdown list.
