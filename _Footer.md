@@ -1,1 +1,1 @@
-<input type="checkbox" id="includeFormerEmployeesCheckBox" name="includeFormerEmployeesCheckBox" ng-model="includeFormerEmployees" class="ng-pristine ng-untouched ng-valid ng-empty">
+<input type="checkbox" id="includeFormerEmployeesCheckBox" name="includeFormerEmployeesCheckBox" ng-model="2" class="ng-pristine ng-untouched ng-valid ng-empty">
