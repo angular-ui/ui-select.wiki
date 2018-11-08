@@ -36,11 +36,11 @@ The `ui-select` directive is the main directive of the module.
 You can set some options at the global level using the `uiSelectConfig` constant like:
 
 ```JavaScript
-app.config(function(uiSelectConfig) {
+app.config(['uiSelectConfig', function(uiSelectConfig) {
   uiSelectConfig.theme = 'bootstrap';
   uiSelectConfig.resetSearchInput = true;
   uiSelectConfig.appendToBody = true;
-});
+}]);
 ```
 
 ### Themes
@@ -56,9 +56,9 @@ Themes can be set at a global level using a provider:
 ```JavaScript
 var app = angular.module('app', ['ui.select']);
 
-app.config(function(uiSelectConfig) {
+app.config(['uiSelectConfig', function(uiSelectConfig) {
   uiSelectConfig.theme = 'bootstrap';
-});
+}]);
 ```
     
 or as a property on the select element like:
@@ -81,9 +81,9 @@ Bower:
 
 Configuration:
 ```JavaScript
-app.config(function(uiSelectConfig) {
+app.config(['uiSelectConfig', function(uiSelectConfig) {
   uiSelectConfig.theme = 'bootstrap';
-});
+}]);
 ```
 
 #### Themes: Select2
@@ -97,9 +97,9 @@ Bower:
 
 Configuration:
 ```JavaScript
-app.config(function(uiSelectConfig) {
+app.config(['uiSelectConfig', function(uiSelectConfig) {
   uiSelectConfig.theme = 'select2';
-});
+}]);
 ```
 
 #### Themes: Selectize
@@ -114,9 +114,9 @@ Bower:
 
 Configuration:
 ```JavaScript
-app.config(function(uiSelectConfig) {
+app.config(['uiSelectConfig', function(uiSelectConfig) {
   uiSelectConfig.theme = 'selectize';
-});
+}]);
 ```
     
 ### Examples: Multiple Selection
