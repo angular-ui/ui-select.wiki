@@ -1,6 +1,6 @@
 Many requests for custom features can be satisfied by accessing the `uiSelectController` in your own custom directive. 
 
-To do this, create a directive of your own which `require`s the `uiSelect` directive, like so:
+To do this, create a directive of your own which `require`s the `uiSelect` directive, as shown below:
 
 ```js
 myModule.directive('myUiSelect', function() {
@@ -13,7 +13,7 @@ myModule.directive('myUiSelect', function() {
 });
 ```
 
-Using it like so:
+Using it as illustrated below:
 ```
 <ui-select my-ui-select ng-model="person.selected">
   <ui-select-match> ... </ui-select-match>
